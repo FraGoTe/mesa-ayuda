@@ -1,0 +1,13 @@
+[Unit]
+Description=MesaAyuda laboratorio
+After=network-online.target
+Wants=network-online.target
+[Service]
+User=mesa
+WorkingDirectory=/opt/mesa
+EnvironmentFile=/etc/mesa.env
+ExecStart=/usr/bin/node /opt/mesa/server.mjs
+Restart=on-failure
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target

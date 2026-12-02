@@ -1,0 +1,6 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MesaAyuda</title>
+<style>body{font:18px system-ui;max-width:850px;margin:40px auto;padding:20px;background:#f4f7fa;color:#16324a}button,input,textarea{font:inherit;padding:10px;margin:6px 0}input,textarea{display:block;width:90%}article{background:white;padding:20px;margin:16px 0;border:1px solid #cbd5e1}button{cursor:pointer}#message{white-space:pre-wrap}small{display:block}</style>
+<h1>MesaAyuda</h1><p id="mode"></p><button id="login">Iniciar sesión</button> <button id="logout">Salir</button>
+<form id="create"><h2>Nuevo ticket</h2><label>Título<input id="title" maxlength="120" required></label><label>Descripción<textarea id="description" maxlength="4000"></textarea></label><button>Crear ticket</button></form>
+<p id="message" role="status"></p><button id="refresh">Actualizar</button><div id="tickets"></div><button id="more" hidden>Más tickets</button>
+<script src="/config.js"></script><script src="/app.js"></script></html>
